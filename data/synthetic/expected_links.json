@@ -1,0 +1,20 @@
+{
+  "description": "Expected relationships for the synthetic complaint set. Used by tests and evaluation. All identifiers are fictional.",
+  "expected_campaigns": [
+    {"name": "Fake work-from-home registration fee", "members": ["CS-001", "CS-002", "CS-006"]},
+    {"name": "Bank KYC phishing clone", "members": ["CS-003", "CS-005", "CS-012"]},
+    {"name": "Prize / lucky draw lure", "members": ["CS-004", "CS-009"]}
+  ],
+  "expected_relations": [
+    {"a": "CS-001", "b": "CS-002", "relation": "exact", "reason": "shared phone and UPI ID"},
+    {"a": "CS-001", "b": "CS-006", "relation": "exact", "reason": "shared UPI ID"},
+    {"a": "CS-003", "b": "CS-005", "relation": "exact", "reason": "shared URL"},
+    {"a": "CS-003", "b": "CS-012", "relation": "exact", "reason": "shared domain and path prefix"},
+    {"a": "CS-004", "b": "CS-009", "relation": "exact", "reason": "shared domain"}
+  ],
+  "expected_no_links": [
+    ["CS-007", "CS-008"],
+    ["CS-010", "CS-011"],
+    ["CS-008", "CS-011"]
+  ]
+}

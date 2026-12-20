@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cybersentinel-api"
+version = "0.1.0"
+description = "CyberSentinel AI - campaign-aware cyber intelligence platform (API and deterministic core)"
+requires-python = ">=3.11"
+# The deterministic core is stdlib-only. Everything else is an optional extra so
+# the platform can be developed and tested on any machine.
+dependencies = []
+
+[project.optional-dependencies]
+api = [
+  "fastapi>=0.115",
+  "uvicorn[standard]>=0.30",
+  "pydantic>=2.7",
+  "pyyaml>=6.0",
+]
+rag = [
+  "pyyaml>=6.0",
+  "psycopg[binary]>=3.2",
+  "pgvector>=0.3",
+  "sentence-transformers>=3.0",
+]
+ml = [
+  "gliner>=0.2.13",
+  "onnxruntime>=1.18",
+  "pillow>=10.0",
+  "networkx>=3.2",
+  "pandas>=2.2",
+  "openpyxl>=3.1",
+]
+dev = [
+  "pytest>=8.0",
+  "ruff>=0.6",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["app*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+# Ruff configuration lives in the repository root (ruff.toml).

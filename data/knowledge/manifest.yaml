@@ -1,0 +1,51 @@
+# Seed corpus manifest.
+# Every document entering the RAG index must be listed here with source and licence.
+# Documents shipped in this repository are TEAM-AUTHORED summaries written for the
+# hackathon. They are not official texts and must not be quoted as legal authority.
+corpus_version: 0.1
+documents:
+  - id: playbook-job-task-scam
+    path: playbooks/job_task_scam.md
+    title: "Playbook: fake work-from-home and task scams"
+    publisher: "CyberSentinel AI team"
+    kind: playbook
+    license: "team-authored"
+    effective_date: 2026-12-01
+    source_url: ""
+    status: seed
+  - id: playbook-kyc-phishing
+    path: playbooks/kyc_phishing.md
+    title: "Playbook: bank KYC expiry and account-block phishing"
+    publisher: "CyberSentinel AI team"
+    kind: playbook
+    license: "team-authored"
+    effective_date: 2026-12-01
+    source_url: ""
+    status: seed
+  - id: playbook-prize-lottery
+    path: playbooks/prize_lottery.md
+    title: "Playbook: prize, lucky draw and reward lures"
+    publisher: "CyberSentinel AI team"
+    kind: playbook
+    license: "team-authored"
+    effective_date: 2026-12-01
+    source_url: ""
+    status: seed
+  - id: sop-indicator-correlation
+    path: sop/indicator_correlation.md
+    title: "SOP: interpreting link strength in indicator correlation"
+    publisher: "CyberSentinel AI team"
+    kind: sop
+    license: "team-authored"
+    effective_date: 2026-12-01
+    source_url: ""
+    status: seed
+  - id: template-suspected-fraud-domain
+    path: templates/suspected_fraud_domain_notice.md
+    title: "Template: request for information regarding a suspected fraud domain"
+    publisher: "CyberSentinel AI team (placeholder, requires Legal Cell approval)"
+    kind: template
+    license: "team-authored"
+    effective_date: 2026-12-01
+    source_url: ""
+    status: placeholder-requires-legal-review

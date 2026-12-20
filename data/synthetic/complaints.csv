@@ -1,0 +1,13 @@
+complaint_id,message,platform,reported_date
+CS-001,"வீட்டிலிருந்தே வேலை! registration fee Rs. 499 செலுத்துங்கள். Contact +91 9876543210. Pay to jobsupport@oksbi",WhatsApp,2026-12-12
+CS-002,"Work from home guaranteed. Pay Rs 499 registration fee. Contact +91 98765 43210 and UPI jobsupport@oksbi",Telegram,2026-12-13
+CS-003,"Your bank account will be blocked. Verify immediately at http://secure-bank-check.example/login",SMS,2026-12-14
+CS-004,"Congratulations! You won a prize. Claim now at http://claim-reward.example and share your details.",Instagram,2026-12-15
+CS-005,"உங்கள் KYC காலாவதியாகிறது. இந்த link-ல் உடனே update செய்யவும்: http://secure-bank-check.example/login",WhatsApp,2026-12-16
+CS-006,"Part time job offer. Earn 3000 per day. Send registration fee to jobsupport@oksbi. Telegram @jobhelpofficial",Telegram,2026-12-17
+CS-007,"Guaranteed 30 percent returns. Invest now, transfer to quickgain@ybl. Contact @quickgain_help for details",Instagram,2026-12-18
+CS-008,"Your parcel is held at customs. Pay clearance fee at http://indiapost-redelivery.example/pay and UPI postal.fee@paytm",WhatsApp,2026-12-19
+CS-009,"You have won a lucky draw. Claim your reward at http://claim-reward.example/winner today",Telegram,2026-12-20
+CS-010,"Instant loan approved. Pay processing fee to loanfast@axl. Visit http://instant-loan-offer.example/apply",SMS,2026-12-20
+CS-011,"Dear customer your electricity bill is pending. Pay now at http://power-bill-pay.example/bill or account will be disconnected",SMS,2026-12-21
+CS-012,"வங்கி கணக்கு முடக்கப்படும். உடனே KYC update செய்யவும் http://secure-bank-check.example/login-verify",WhatsApp,2026-12-21

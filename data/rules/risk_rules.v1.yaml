@@ -1,0 +1,65 @@
+version: v1
+description: >-
+  Triage heuristics for complaint risk. Scores are investigative signals for
+  human review, not probabilities of fraud. Change weights only with a new
+  version and an evaluation note.
+score_caps:
+  high: 60
+  medium: 30
+categories:
+  payment_request:
+    weight: 25
+    terms:
+      - registration fee
+      - processing fee
+      - clearance fee
+      - invest now
+      - pay now
+      - pay to
+      - transfer to
+      - செலுத்துங்கள்
+      - பணம்
+      - கட்டணம்
+  urgency_or_threat:
+    weight: 20
+    terms:
+      - immediately
+      - urgent
+      - will be blocked
+      - will be disconnected
+      - account will be
+      - உடனே
+      - முடக்கப்படும்
+      - காலாவதியாகிறது
+  prize_or_job_bait:
+    weight: 20
+    terms:
+      - won a prize
+      - lucky draw
+      - guaranteed
+      - work from home
+      - guaranteed 30 percent
+      - instant loan
+      - earn 3000
+      - வீட்டிலிருந்தே வேலை
+      - part time job
+      - investment
+indicator_weights:
+  url: 15
+  upi: 10
+  phone: 10
+  handle: 5
+  domain: 5
+evidence_confidence:
+  # Number of distinct indicator types with a validated value that count as
+  # independent evidence. Intel hits (blacklist, template reuse) add one each.
+  medium: 2
+  high: 4
+priority:
+  high_score: 60
+  high_with_confidence: 40
+  medium_score: 30
+note: >-
+  Missing intelligence (failed enrichment) never adds or removes points; scores
+  are computed from what is present in the complaint text and validated
+  indicators only.
